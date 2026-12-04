@@ -2,6 +2,9 @@ name = "idea-vault"
 compatibility_date = "2024-11-01"
 pages_build_output_dir = "public"
 
+[assets]
+directory = "."
+
 [[d1_databases]]
 binding = "DB"
 database_name = "idea-vault-db"
