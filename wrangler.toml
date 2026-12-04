@@ -1,9 +1,11 @@
 name = "idea-vault"
 compatibility_date = "2024-11-01"
-pages_build_output_dir = "public"
+main = "src/index.js"
 
 [assets]
-directory = "."
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
 
 [[d1_databases]]
 binding = "DB"
