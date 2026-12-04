@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SVG & Design Idea Vault</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>✨ SVG & Design Idea Vault</h1>
+      <p>ඔයාගේ නිර්මාණ අදහස් පිළිවෙළට ගබඩා කර තබාගන්න</p>
+    </header>
+
+    <!-- අලුත් Idea එකක් එකතු කරන Form එක -->
+    <section class="add-card">
+      <form id="idea-form">
+        <div class="form-row">
+          <input type="text" id="title-input" placeholder="Design Idea එකේ නම (උදා: Minimalist Cat Line Art)" required />
+          <select id="category-select">
+            <!-- Categories මෙතනට JavaScript වලින් load වෙනවා -->
+          </select>
+        </div>
+        <textarea id="desc-input" rows="2" placeholder="විස්තරය හෝ සටහන් (අත්‍යවශ්‍ය නැත)..."></textarea>
+        <button type="submit" class="btn-primary">+ Idea එක Save කරන්න</button>
+      </form>
+    </section>
+
+    <!-- Search සහ Filter කරන කොටස -->
+    <section class="filters">
+      <input type="text" id="search-input" placeholder="🔍 Ideas සොයන්න..." />
+      <select id="filter-category">
+        <option value="">සියලුම Categories</option>
+      </select>
+      <button id="fav-filter-btn" class="btn-outline" data-active="false">⭐ Favorites පමණක්</button>
+    </section>
+
+    <!-- Ideas පෙන්වන Grid එක -->
+    <main id="ideas-grid" class="ideas-grid">
+      <p class="loading">දත්ත පූරණය වෙමින් පවතී...</p>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
